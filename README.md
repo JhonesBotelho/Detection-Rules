@@ -14,7 +14,9 @@ This repository aims to share practical knowledge on building, documenting, and 
 ## Repository Structure
 
 Detection-Rules/
+
 ├── Initial Access/
+
 │ ├── okta/
 │ │ └── multiple-admin-console-attempts-followed-by-success.md
 │ ├── aws/
