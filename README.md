@@ -18,16 +18,29 @@ Detection-Rules/
 ├── Initial Access/
 
 │ ├── okta/
+
 │ │ └── multiple-admin-console-attempts-followed-by-success.md
+
 │ ├── aws/
+
 │ ├── Windows/
+
 │ ├── Linux/
+
 │ └── ...
+
 ├── Execution/
+
 ├── Persistence/
+
 ├── Privilege Escalation/
+
 ├── .../
+
 ├── templates/
+
 │ └── rule-template.md
+
 ├── README.md
+
 └── LICENSE
